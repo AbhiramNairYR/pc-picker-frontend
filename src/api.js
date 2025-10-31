@@ -2,7 +2,13 @@
 import axios from 'axios';
 
 // Set up the base URL for your server
-const API = axios.create({ baseURL: 'http://localhost:5000/api' });
+// BEFORE
+// const API = axios.create({ baseURL: 'http://localhost:5000/api' });
+
+// AFTER
+const API = axios.create({ 
+  baseURL: 'https://pc-picker-server.onrender.com/api' 
+});
 
 // This is a powerful interceptor that automatically adds the
 // "Authorization: Bearer <token>" header to every request
